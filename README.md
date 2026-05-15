@@ -26,12 +26,12 @@ practices in API development.
 - UUID (google/uuid)
 
 ## Project Structure
-securememory-api/
-├── main.go
-├── models/
-│   └── user.go
-└── controllers/
-    └── user_controllers.go
+    securememory-api/
+    ├── main.go
+    ├── models/
+    │   └── user.go
+    └── controllers/
+        └── user_controllers.go
 
 ## Part of
 SecureMemory API is the second phase of the SecureMemory project, evolving from a CLI data store to a REST API. Both are building blocks toward SecureFlow, an end-to-end secure fintech microservices platform on AWS with real-world SSDLC.
